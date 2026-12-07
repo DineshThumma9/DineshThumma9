@@ -14,4 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[![@DineshThumma9's Tech Stack](https://libcloud.fastapicloud.dev/s/s_4fa8bfad/cloud.svg)](https://libcloud.fastapicloud.dev/s/s_4fa8bfad)
+
+[![@DineshThumma9's Tech Stack](https://libcloud.fastapicloud.dev/s/s_18b6b24b/cloud.svg)](https://libcloud.fastapicloud.dev/s/s_18b6b24b)
