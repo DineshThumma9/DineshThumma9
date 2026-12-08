@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![@DineshThumma9's Tech Stack](https://libcloud.fastapicloud.dev/s/s_18b6b24b/cloud.svg)](https://libcloud.fastapicloud.dev/s/s_18b6b24b)
+[![@DineshThumma9's Tech Stack](https://libcloud.fastapicloud.dev/s/s_8f1bcc728d28/cloud.svg?theme=space&size=web&sort_by=most-used&max=100)](https://libcloud.fastapicloud.dev/s/s_8f1bcc728d28?theme=paper)
