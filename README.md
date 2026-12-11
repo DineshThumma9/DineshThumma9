@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Am Dinesh Thumma,final year undergrad working on Interested in Backend and GenAI 
+My Routine libs/stack i work with 
 <!--
 **DineshThumma9/DineshThumma9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
