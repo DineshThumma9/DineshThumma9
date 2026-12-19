@@ -18,4 +18,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![@DineshThumma9's Tech Stack](https://libcloud.fastapicloud.dev/s/s_63c23965ca61/cloud.svg?theme=space&size=readme&sort_by=most-used&max=75&shape=circle)](https://libcloud.fastapicloud.dev/s/s_63c23965ca61?theme=space)
+[![@DineshThumma9's Tech Stack](https://libkloud.vercel.app/s/s_fa9064b5a201/cloud.svg?theme=space&size=readme&sort_by=most-used&max=100&shape=circle)](https://libkloud.vercel.app/s/s_fa9064b5a201?theme=space)
